@@ -1,0 +1,125 @@
+Aluno: Vitor Gabriel Moraes Cerdeira 
+Curso: Engenharia da computação
+Matéria: I.A
+
+
+1. O que é um agente inteligente na IA?
+R = b) Um sistema que percebe o ambiente e age para maximizar seu desempenho
+
+2. O que significa a sigla PEAS em relação a agentes inteligentes?
+R = c) Performance, Ambiente, Atuadores, Sensores
+
+3. Qual dos seguintes NÃO é um exemplo de área de aplicação da IA?
+R = c) Fabricação de móveis artesanais sem máquinas
+
+4. Qual dos seguintes é um tipo de agente inteligente?
+R = a) Agente reflexivo simples
+
+5. Ambientes podem ser categorizados de diferentes formas. Qual dos seguintes é um ambiente dinâmico?
+R = b) Um ambiente de trânsito real com múltiplos veículos
+
+6. Em relação à ética em IA, qual dos seguintes desafios NÃO está diretamente relacionado à IA?
+R = c) Impacto ambiental do uso de energias renováveis
+
+7. Em que período ocorreu a primeira grande onda de pesquisas em Inteligência Artificial, culminando no desenvolvimento dos primeiros sistemas baseados em regras?
+R = a) Década de 1950
+
+8. O que levou ao "inverno da IA" nas décadas de 1970 e 1980?
+R = c) A falta de progresso significativo e cortes de financiamento
+
+9. Na IA atual, um dos avanços mais impactantes foi a ascensão do aprendizado profundo. Qual das seguintes tecnologias é baseada nesse conceito?
+R = b) Redes Neurais Convulsionais (CNNs)
+
+10. Sobre riscos da IA, qual das opções abaixo representa um problema real?
+R = b) A IA pode ser usada para criar deepfakes e espalhar desinformação
+
+11. Defina o conceito de agente racional em IA.
+R = Um agente racional é aquele que faz a coisa certa, ou seja, age de forma a maximizar sua medida de desempenho, considerando o que ele percebe e seu conhecimento prévio. Sua ação visa alcançar o melhor resultado esperado.
+
+12. Dê dois exemplos de como a IA é aplicada na saúde.
+R = - Diagnóstico de doenças: Sistemas de IA podem analisar imagens médicas (como ressonâncias e raios-X) para detectar tumores ou anomalias com precisão, auxiliando os médicos.
+- Desenvolvimento de medicamentos: Algoritmos de IA podem acelerar a descoberta de novas moléculas e prever a eficácia de compostos, otimizando o processo de criação de novos remédios.
+
+13. Explique a diferença entre um ambiente totalmente observável e um parcialmente observável.
+R = - **Totalmente observável:** O agente consegue perceber e ter acesso a todo o estado do ambiente a qualquer momento. Ele "sabe" tudo o que precisa para tomar a decisão correta.
+- **Parcialmente observável:** O agente não consegue acessar o estado completo do ambiente. Ele pode ter uma visão limitada, imperfeita ou incompleta, e precisa tomar decisões com base em informações incertas ou ausentes.
+
+14. Mencione um impacto positivo e um negativo da IA no mercado de trabalho.
+R = - **Positivo:** A IA pode criar novas oportunidades de emprego em áreas como desenvolvimento, manutenção e treinamento de sistemas de IA, além de aumentar a produtividade e a segurança em diversos setores.
+- **Negativo:** A IA pode levar à automação de tarefas repetitivas e rotineiras, resultando na substituição de trabalhadores em certas funções e exigindo que a força de trabalho se adapte a novas habilidades.
+
+15. Qual foi o papel do aprendizado de máquina na revolução da IA nos tempos atuais?
+R = O aprendizado de máquina (machine learning) permitiu que a IA se movesse de sistemas baseados em regras rígidas para modelos que podem aprender com dados. Isso possibilitou o desenvolvimento de sistemas mais flexíveis e poderosos, como reconhecimento de imagem, processamento de linguagem natural e veículos autônomos, que antes eram inviáveis.
+
+16. Qual das seguintes afirmações é verdadeira sobre agentes reflexivos simples?
+R = b) Eles tomam decisões apenas com base na percepção atual do ambiente.
+
+17. Os agentes baseados em modelo diferem dos agentes reflexivos simples porque:
+R = c) Mantêm uma representação interna do estado do ambiente.
+
+18. Qual dos seguintes agentes é capaz de aprender e adaptar seu comportamento ao longo do tempo?
+R = d) Agente que aprende
+
+19. Qual das seguintes opções NÃO é uma característica dos agentes baseados em utilidade?
+R = b) Eles são sempre mais eficientes do que agentes baseados em objetivos.
+
+20. Sobre agentes inteligentes, assinale a alternativa correta:
+R = c) Agentes reflexivos simples podem ser ineficientes em ambientes dinâmicos.
+
+21. Um ambiente é considerado estocástico quando:
+R = c) Há incerteza nas transições entre estados.
+
+22. Qual dos seguintes ambientes é um exemplo de ambiente sequencial?
+R = a) Jogo de xadrez
+
+23. Qual característica diferencia um ambiente discreto de um ambiente contínuo?
+R = a) No ambiente discreto, há um número finito de ações possíveis.
+
+24. Ambientes podem ser categorizados de várias formas. Qual das alternativas apresenta um ambiente parcialmente observável?
+R = a) Um jogo de pôquer
+
+25. Qual dos seguintes exemplos representa um ambiente dinâmico?
+R = b) Controle de tráfego em tempo real
+
+26. Qual a principal diferença entre um agente baseado em objetivos e um agente baseado em utilidade?
+R = - **Agente baseado em objetivos:** Toma decisões para alcançar um estado-objetivo específico (sim ou não). Ele foca em atingir a meta.
+- **Agente baseado em utilidade:** Avalia o "quão bom" é cada estado e ação por meio de uma função de utilidade. Ele busca o estado com a maior utilidade, podendo considerar diferentes resultados e a probabilidade de cada um.
+
+27. Dê um exemplo de um agente que aprende na vida real.
+R = Um filtro de spam de e-mail. Inicialmente, ele pode ter regras básicas, mas com o tempo, ele "aprende" a classificar e-mails como spam ou não spam com base nas marcações que o usuário faz, melhorando sua precisão.
+
+28. Por que agentes reflexivos simples podem não ser eficientes em ambientes parcialmente observáveis?
+R = Porque eles só consideram a percepção atual para tomar uma decisão. Em ambientes parcialmente observáveis, o estado atual pode ser ambíguo ou incompleto. Sem um histórico ou um modelo interno, o agente pode tomar decisões erradas, pois não tem informação suficiente sobre o que está acontecendo no restante do ambiente.
+
+29. Explique a diferença entre um ambiente determinístico e um ambiente estocástico.
+R = - **Determinístico:** As ações do agente sempre levam a um único e previsível resultado. O futuro estado do ambiente é totalmente determinado pelo estado atual e pela ação do agente.
+- **Estocástico:** As ações do agente podem levar a múltiplos resultados possíveis, com uma certa probabilidade para cada um. Há incerteza, e o agente precisa lidar com essa probabilidade ao tomar decisões.
+
+30. Cite um exemplo de ambiente contínuo e um exemplo de ambiente discreto.
+R = - **Ambiente contínuo:** Dirigir um carro em uma estrada. A posição, velocidade e ângulo do volante podem ter infinitos valores.
+- **Ambiente discreto:** Um jogo de xadrez. Há um número finito de estados (posições das peças) e um número finito de ações (movimentos).
+
+31. O que foi o Teste de Turing, proposto por Alan Turing em 1950?
+R = b) Um método para determinar se uma máquina pode exibir comportamento inteligente equivalente ao humano
+
+32. Um assistente virtual de voz, como a Siri ou o Google Assistant, recebe comandos de voz dos usuários e responde com informações úteis. Suponha que esse sistema esteja programado para reconhecer padrões de fala e responder de acordo com um conjunto pré-definido de regras. No entanto, uma versão mais avançada é capaz de aprender com as interações dos usuários e melhorar suas respostas ao longo do tempo.
+R = a) A versão básica do assistente virtual é um **agente reflexivo simples** ou **baseado em regras**. A versão avançada é um **agente que aprende**.
+b) O **agente reflexivo simples** usa regras fixas para mapear percepções a ações, sem histórico ou aprendizado. O **agente que aprende** possui um componente de aprendizado que o permite adaptar suas regras internas, modelos ou comportamentos com base em feedback e dados de interações anteriores.
+c) Os desafios incluem a necessidade de grandes volumes de dados de treinamento, o risco de **viés algorítmico** (se os dados de treinamento não forem representativos), a complexidade de avaliar e garantir a precisão das respostas, e a manutenção da **privacidade e segurança** dos dados dos usuários.
+
+33. Um robô agrícola é projetado para monitorar plantações e aplicar fertilizantes conforme a necessidade do solo. Inicialmente, ele opera de forma programada, seguindo um mapa pré-definido. No entanto, uma versão mais sofisticada do robô é equipada com sensores que analisam o estado da plantação em tempo real e ajustam a quantidade de fertilizante de acordo com uma função de otimização.
+R = a) A primeira versão é um **agente baseado em regras**, que segue um plano fixo. A segunda versão é um **agente baseado em modelo** e **em utilidade**, pois ele constrói uma representação interna do ambiente (o estado da plantação) e age para maximizar um resultado (crescimento da colheita).
+b) A modelagem do ambiente permite que o agente não apenas reaja, mas entenda o "porquê" de suas ações. Ele pode prever como a aplicação de fertilizante irá afetar a plantação ao longo do tempo, ajustando sua estratégia de forma proativa para otimizar os resultados, em vez de apenas seguir um plano pré-definido.
+c) Em um ambiente parcialmente observável (por exemplo, se nem todas as partes da plantação puderem ser escaneadas), o robô poderia usar **inferência** e **probabilidade** para estimar o estado de áreas não observadas com base nos dados que ele já tem. Ele poderia manter um **modelo de crença** (belief state), que é uma distribuição de probabilidade sobre os possíveis estados do ambiente.
+
+34. Um sistema de controle de tráfego urbano inteligente é implementado para coordenar semáforos e reduzir congestionamentos. O sistema recebe informações em tempo real de sensores nas vias e ajusta os tempos dos semáforos para melhorar o fluxo.
+R = a) - **Observabilidade:** Parcialmente observável, pois o sistema pode ter sensores nas vias, mas não tem uma visão completa e perfeita de todos os veículos e pedestres em todos os momentos.
+- **Dinâmica:** Dinâmico, pois o ambiente de trânsito muda constantemente, independentemente das ações do agente (o fluxo de carros e pedestres varia).
+- **Determinismo:** Estocástico, pois o comportamento de motoristas e pedestres é imprevisível. O mesmo conjunto de semáforos verdes não garante o mesmo fluxo de veículos.
+b) O sistema pode usar **modelos probabilísticos** para prever o fluxo de tráfego e as ações mais prováveis. Ele também pode usar **algoritmos de otimização** para encontrar a melhor combinação de tempos de semáforo que maximize o fluxo médio, mesmo com incertezas.
+c) Um carro autônomo nesse ambiente enfrentaria desafios como a **imprevisibilidade** das ações de outros motoristas (que podem mudar de faixa ou frear bruscamente), a **interação com pedestres** (que podem não seguir as regras) e a **comunicação** com o sistema de semáforos. Ele precisa reagir em tempo real a situações inesperadas.
+
+35. Uma empresa de logística implementa drones para entregar pacotes em cidades com alto tráfego aéreo e edifícios altos. O sistema de navegação dos drones deve evitar colisões com pássaros, outros drones e prédios, além de reagir rapidamente a mudanças meteorológicas, como ventos fortes.
+Dado esse cenário, qual é o tipo de agente mais apropriado para controlar os drones?
+R = d) Agente baseado em utilidade, pois pode calcular a melhor rota considerando eficiência, tempo e segurança.
+```
